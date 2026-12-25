@@ -1,6 +1,19 @@
 # Mohamed Halouani
 
-**Ingénieur logiciel junior, Java / Spring et DevOps.** Je cherche un premier poste DevOps / Cloud en France.
+**Ingénieur logiciel, Java / Spring et DevOps.** Diplômé en 2026 (ENSIM et ESPRIT), je cherche un premier poste DevOps / Cloud en France. Disponible immédiatement.
+
+[LinkedIn](https://www.linkedin.com/in/mohamed-halouani)
+
+## Expérience (stages)
+
+| Période | Entreprise | Ce que j'ai fait |
+|---|---|---|
+| 03/2026 – 08/2026 | **Akelio**, Le Mans<br>Développeur full-stack | Cinq API Spring Boot optimisées, avec un temps de réponse réduit d'au moins 80 %. Module de gestion des temps livré en production (Vue.js, Spring Boot, MySQL). |
+| 07/2024 – 09/2024 | **Keyrus**, Tunisie<br>DevOps | Supervision d'une API Gateway sur Kubernetes avec Prometheus et Grafana, chart Helm, déploiement automatisé avec GitHub Actions et Argo CD. |
+| 05/2023 – 06/2023 | **Satoripop**, Tunisie<br>DevOps | Microservices Spring Boot déployés sur Kubernetes, chaîne CI/CD, administration Linux. |
+| 02/2022 – 05/2022 | **Quick Medical Services**, Tunisie<br>Développeur web | Site e-commerce Next.js, Node.js et MongoDB. En trois mois, plus de 40 % des commandes sont passées par le site. |
+
+**Projet académique, 2023 – 2024 :** avec une équipe de six, transformer six PC en cloud privé OpenStack, avec Terraform, Ansible, Kubernetes et un déploiement sur Azure.
 
 ## Projets DevOps
 
@@ -26,4 +39,10 @@
 
 La plupart de ces projets ont été repris fin 2026 avec l'aide de Claude. Les commits le montrent, et chaque README indique les limites du projet.
 
-En apprentissage : AWS, Terraform et Ansible.
+## Formation
+
+- **Double diplôme d'ingénieur, 2026** : génie logiciel à l'ENSIM (Le Mans Université) et cloud computing à ESPRIT (Tunisie)
+- **Licence en sciences informatiques, 2022** : ISSAT Sousse (Tunisie)
+- **Langues** : français courant, anglais avancé (TOEIC 950), arabe langue maternelle
+
+En préparation : certification AWS Solutions Architect Associate.
