@@ -37,7 +37,7 @@
 - **[phone-vibration-active-learning](https://github.com/HalouaniMohamed/phone-vibration-active-learning)** : reconnaître un téléphone au son de sa vibration, et voir pourquoi le premier score était trop beau.
 - **[titanic-survival-notebook](https://github.com/HalouaniMohamed/titanic-survival-notebook)** : neuf modèles comparés à une règle simple sur les données du Titanic.
 
-La plupart de ces projets ont été repris fin 2026 avec l'aide de Claude. Les commits le montrent, et chaque README indique les limites du projet.
+La plupart de ces projets ont été repris fin 2026. Chaque README indique les limites du projet.
 
 ## Formation
 
